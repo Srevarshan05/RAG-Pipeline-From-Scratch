@@ -1,0 +1,11 @@
+Real-Time Audio Deepfake and Liveness Verification
+
+A comprehensive system designed to detect synthesized audio and verify human liveness in real-time, built with a modern web stack and advanced neural network architecture.
+
+Key Features:
+- React frontend with custom MediaRecorder configurations
+- Efficient FastAPI backend integration
+- Powered by the ECAPA-TDNN model for robust voice analysis
+- Comprehensive academic project documentation
+
+This architecture ensures secure and accurate audio validation for identity verification pipelines.

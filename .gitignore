@@ -1,0 +1,23 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment files
+.env
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Jupyter and notebook outputs
+.ipynb_checkpoints/
+
+# Local data and runtime artifacts
+data/vector_store/
+*.sqlite3

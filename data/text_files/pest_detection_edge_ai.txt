@@ -1,0 +1,11 @@
+Odoiporous longicollis Pest Detection System
+
+This project involves a non-invasive dual-mode edge-AI device designed specifically for the detection of the Odoiporous longicollis species in agricultural settings. It was engineered entirely as a solo development effort.
+
+Key Features:
+- Lightweight model deployed on a local Raspberry Pi 4B
+- Operates entirely locally without reliance on cloud infrastructure services
+- Dual-mode edge-AI capabilities for real-time quality control
+- Officially published under Patent Application No. 202541116228 A
+
+This system is built to provide rapid, on-device analysis for sustainable agricultural management.

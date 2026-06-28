@@ -1,0 +1,10 @@
+ACAS Dhristi Predictive Capacity System
+
+Developed as a solo participant, ACAS Dhristi is a predictive capacity advisory system built for advanced analytics and forecasting.
+
+Key Features:
+- Leverages XGBoost for high-performance gradient boosting
+- Integrates Spatio-Temporal Graph Neural Networks (STGNNs)
+- Designed to handle complex, time-series operational metrics
+
+The framework provides deep analytical insights and actionable advisory data based on spatial and temporal patterns.
